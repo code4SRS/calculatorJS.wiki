@@ -1,0 +1,1 @@
+A custom sidebar that does something.
